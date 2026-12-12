@@ -48,3 +48,8 @@ caught. Run it at both.
 | data-layer tests, migration tests, EF InMemory vs real engine | `testing/data-layer-testing.md` |
 | SQL Server, filtered indexes, query store, parameter sniffing, Always On | `providers/sql-server-practices.md` |
 | PostgreSQL, Npgsql, partial indexes, JSONB, upsert, advisory locks, uuidv7 | `providers/postgresql-practices.md` |
+| transactional outbox, inbox dedupe, dual writes, at-least-once effects | `reliability/transactional-outbox-and-inbox.md` |
+| schema design, normalization, denormalization, check/unique constraints, foreign keys | `sql/schema-design-and-constraints.md` |
+| JSON columns, jsonb, document data, primitive collections, schemaless shapes | `modelling/json-columns-and-document-data.md` |
+| seed data, reference data, HasData, idempotent seeding, lookup tables | `ef-core/seed-and-reference-data.md` |
+| backups, restore drills, point-in-time recovery, disaster recovery, RPO/RTO | `operations/backup-restore-and-recovery.md` |

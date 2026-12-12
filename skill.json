@@ -1,6 +1,6 @@
 {
   "name": "dotnet-data",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Data access done properly in .NET: EF Core change tracking, query performance and N+1s, migrations with expand-and-contract, transactions and optimistic concurrency, set-based bulk operations, Dapper vs EF Core, DTO projections, indexes and query plans, entity/aggregate design, keys and UUIDv7, multi-tenancy isolation, connection pooling and execution strategies, query caching, data-layer testing, and SQL Server/PostgreSQL provider practices.",
   "tags": [
     "dotnet",
@@ -21,7 +21,14 @@
     "multi-tenancy",
     "connection-pooling",
     "sql-server",
-    "postgresql"
+    "postgresql",
+    "outbox",
+    "schema-design",
+    "constraints",
+    "json-columns",
+    "seed-data",
+    "backup",
+    "disaster-recovery"
   ],
   "entrypoint": "SKILL.md"
 }

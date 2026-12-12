@@ -39,16 +39,18 @@ the checks to run before merging.
 
 | Category | Guides |
 | --- | --- |
-| `ef-core/` | Change tracking, query performance and N+1s, migrations/expand-contract, transactions/concurrency, set-based bulk operations |
+| `ef-core/` | Change tracking, query performance and N+1s, migrations/expand-contract, transactions/concurrency, set-based bulk operations, seed and reference data |
 | `dapper/` | EF Core vs Dapper by query shape, hybrid boundaries |
 | `mapping/` | DTO projections in SQL, mapper-library discipline |
-| `sql/` | Index design from predicates, execution plans, parameterization |
-| `modelling/` | Aggregates/value objects/soft delete, key strategies incl. UUIDv7 |
+| `sql/` | Index design from predicates, execution plans, parameterization, schema design and constraints |
+| `modelling/` | Aggregates/value objects/soft delete, key strategies incl. UUIDv7, JSON columns and document data |
 | `tenancy/` | Shared/schema/database isolation, query filters, job tenant context |
 | `resilience/` | Connection pooling maths, timeouts, execution strategies |
 | `caching/` | Result caching keys, TTLs, and invalidation ownership |
 | `testing/` | Data-layer tests against real engines, migration tests |
 | `providers/` | SQL Server practices (filtered indexes, query store), PostgreSQL practices (partial indexes, upserts, JSONB) |
+| `reliability/` | Transactional outbox/inbox, at-least-once effects with dedupe |
+| `operations/` | Backup, restore drills, point-in-time recovery, RPO/RTO |
 
 ## Stance
 
